@@ -178,3 +178,9 @@ template.html        install page (iOS + Android buttons rendered as needed)
 ota.conf.example     copy → <project>.conf and edit
 ~/.ota-deploy/       generated: public/<slug>/ (served) + state/<slug>/ (build #, changelog)
 ```
+
+---
+
+## License
+
+[MIT](LICENSE) © Mario Saputra
