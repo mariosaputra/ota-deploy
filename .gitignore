@@ -1,0 +1,7 @@
+# Local project configs (contain your paths / Telegram token)
+*.conf
+ota.conf
+
+# Anything accidentally placed here
+*.ipa
+*.apk
